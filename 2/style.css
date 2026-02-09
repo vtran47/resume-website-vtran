@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+h1 {
+  color: gray;
+}
+
+nav {
+  background-color: black;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  background-color: navy;
+}
+
+p {
+  padding: 15px;
+  border-radius: 5px;
+}
